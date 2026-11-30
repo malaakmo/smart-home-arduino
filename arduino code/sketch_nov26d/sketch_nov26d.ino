@@ -1,10 +1,11 @@
-// led & light sensor
-
+#include <DHT.h>
 
 const int blueLed = 8;
 const int redLed = 9;
-const int joystickButton = 2;
 const int lightSensor = A0;
+const int dhtPin = 3;
+
+DHT dht(dhtPin, DHT11);
 
 const int darkThreshold = 5;
 const int brightThreshold = 20;
@@ -13,58 +14,70 @@ bool automaticMode = true;
 bool autoLightsOn = false;
 int lightMode = 0;
 
-int lastReading = HIGH;
-int stableButtonState = HIGH;
-
-unsigned long lastChangeTime = 0;
-const unsigned long debounceTime = 50;
-
 unsigned long lastLightRead = 0;
 const unsigned long lightReadInterval = 500;
+
+unsigned long lastDhtRead = 0;
+const unsigned long dhtReadInterval = 2000;
 
 void setup() {
   pinMode(blueLed, OUTPUT);
   pinMode(redLed, OUTPUT);
-  pinMode(joystickButton, INPUT_PULLUP);
 
   Serial.begin(9600);
+  dht.begin();
   updateLights();
 }
 
 void loop() {
-  checkJoystick();
+  checkDashboard();
   readLightSensor();
+  readTemperatureHumidity();
 }
 
-void checkJoystick() {
-  int reading = digitalRead(joystickButton);
+void checkDashboard() {
+  static String command = "";
 
-  if (reading != lastReading) {
-    lastChangeTime = millis();
-  }
+  while (Serial.available() > 0) {
+    char incoming = Serial.read();
 
-  if (millis() - lastChangeTime >= debounceTime) {
-    if (reading != stableButtonState) {
-      stableButtonState = reading;
+    if (incoming == '\n') {
+      command.trim();
 
-      if (stableButtonState == LOW) {
-        if (automaticMode) {
-          automaticMode = false;
-          lightMode = 1;
-        } else {
-          lightMode = (lightMode + 1) % 4;
-        }
-        updateLights();
-      }
+     if (command == "AUTO") {
+  automaticMode = true;
+  updateLights();
+} else if (command == "MANUAL" || command == "OFF") {
+  automaticMode = false;
+  lightMode = 0;
+  updateLights();
+} else if (command == "BLUE") {
+  automaticMode = false;
+  lightMode = 1;
+  updateLights();
+} else if (command == "RED") {
+  automaticMode = false;
+  lightMode = 2;
+  updateLights();
+} else if (command == "BOTH") {
+  automaticMode = false;
+  lightMode = 3;
+  updateLights();
+}
+
+      command = "";
+    } else if (command.length() < 30) {
+      command += incoming;
+    } else {
+      command = "";
     }
   }
-
-  lastReading = reading;
 }
 
 void readLightSensor() {
   if (millis() - lastLightRead >= lightReadInterval) {
     lastLightRead = millis();
+
     int lightValue = analogRead(lightSensor);
 
     Serial.print("Light: ");
@@ -78,7 +91,27 @@ void readLightSensor() {
       } else if (lightValue >= brightThreshold) {
         autoLightsOn = false;
       }
+
       updateLights();
+    }
+  }
+}
+
+void readTemperatureHumidity() {
+  if (millis() - lastDhtRead >= dhtReadInterval) {
+    lastDhtRead = millis();
+
+    float humidity = dht.readHumidity();
+    float temperature = dht.readTemperature();
+
+    if (isnan(humidity) || isnan(temperature)) {
+      Serial.println("Sensor reading failed");
+    } else {
+      Serial.print("Temperature: ");
+      Serial.print(temperature);
+      Serial.print(" C | Humidity: ");
+      Serial.print(humidity);
+      Serial.println(" %");
     }
   }
 }
