@@ -44,6 +44,16 @@ The concept image shows an initial idea of the smart home. The design and placem
 Additional connections will be documented after testing.
 
 ## Current Functionality
+### Fan Control
+
+The fan is powered by an external power supply and can be
+turned on and off using the Node-RED dashboard.
+
+### LCD Display
+
+The LCD1602 screen has been connected and tested with a
+welcome message. The project sketch includes code to display
+temperature and humidity; the combined setup still needs testing.
 
 ### Temperature and Humidity 
 
@@ -99,8 +109,8 @@ The Arduino and breadboard are placed on the roof of the cardboard house. The te
  
  -   ## Next Steps
    
- 1. Make light thresholds adjustable from the dashboard.
- 2. Connect and test the fan.
+ 1. Make light thresholds adjustable from the dashboard. (done )
+ 2. Connect and test the fan. (done ) 
  3.  Build and test a servo-controlled door or window.
  4. Add displays for information and time.
  5. Add dashboard statistics and a reset control.
