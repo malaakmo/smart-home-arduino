@@ -1,0 +1,5 @@
+Node-RED version: 4.1.1
+
+Additional packages used:
+@flowfuse/node-red-dashboard - 1.30.2
+node-red-node-serialport - 2.0.3

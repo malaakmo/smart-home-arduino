@@ -113,6 +113,27 @@ This page displays temperature, humidity, and light sensor readings. It also inc
 The statistics calculate the average of the latest 10 temperature readings and the minimum and maximum readings with their timestamps. A reset button clears the temperature statistics.
 
 The chart, statistics, alert, and light conversion still need to be tested with real sensor readings.
+## How to Run the Project
+
+### Arduino
+
+1. Open the Arduino sketch in Arduino IDE.
+2. Install the DHT sensor library by Adafruit and any required dependencies.
+3. Connect the Arduino Uno to the computer using USB.
+4. Select the correct board and COM port in Arduino IDE.
+5. Upload the sketch to the Arduino.
+
+### Node-RED
+
+1. Start Node-RED and open it in a web browser.
+2. Install Dashboard 2.0 and the serial port nodes used by the project.
+3. Import the `node-red/flows.json` file.
+4. Configure the serial connection to use the Arduino's COM port and 9600 baud.
+5. Close the Arduino Serial Monitor if it is using the same port.
+6. Click Deploy.
+7. Open the dashboard and select the Smart Home or Sensors & Statistics page.
+
+The COM port may be different on another computer.
 
 ## Wiring and Physical Setup
 
