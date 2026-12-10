@@ -16,7 +16,6 @@ This project targets **Tier 2**.
 
 - [x] Two different sensors: LDR and DHT11.
 - [x] Three input components: LDR, DHT11, and joystick button.
-- [x] A component not used in class: joystick.
 - [x] Two dashboard pages with different purposes.
 - [x] Custom HTML and CSS in a dashboard template.
 - [x] Temperature chart and live sensor indicators.
@@ -24,15 +23,14 @@ This project targets **Tier 2**.
 - [x] Reset button for temperature statistics.
 - [x] Temperature alert configured and tested in Node-RED with a simulated high reading.
 - [x] Raw light value displayed beside a converted percentage.
-- [ ] Verify adjustable light thresholds with the connected Arduino.
-- [ ] Test malformed serial messages and confirm they are ignored.
-- [ ] Verify all dashboard controls and the physical setup.
 - [x] Arduino sends sensor readings to Node-RED through the serial port.
-- [ ] Verify that the LEDs respond to the light sensor in automatic mode.
 - [x] Tested manual lighting controls from the dashboard.
-- [ ] Verify at least one additional dashboard control with the connected Arduino.
+- [x] Tested dashboard controls for the fan, parking barrier, and LCD.
+- [x] Tested the joystick button for the parking barrier.
+- [x] Tested automatic lighting with the connected Arduino.
+- [x] Tested that a malformed temperature and humidity message is ignored.
 
-The planned system includes multiple inputs, two-way communication with Node-RED, adjustable thresholds, live statistics and a dashboard with separate pages. Features will be documented as they are implemented and tested. 
+The system includes multiple inputs, two-way communication with Node-RED, adjustable thresholds, live statistics and a dashboard with separate pages.
 
 ## Preliminary Concept
 
@@ -47,15 +45,15 @@ The concept image shows an initial idea of the smart home. The design and placem
 | --- | --- | --- |
 | Arduino Uno | Reads inputs and controls connected components | In use |
 | Light Sensor (LDR) | Measures the surrounding light level | Tested |
-| Joystick Button | Toggles the parking barrier | Added to the sketch; needs verification |
+| Joystick Button | Toggles the parking barrier | Tested  |
 | Blue LED | Represents a light inside the house | Tested |
 | Red LED | Represents a second light inside the house | Tested |
 | DHT11 Sensor | Measures temperature and humidity | Tested |
 | Small DC Fan | Provides ventilation | Connected and tested |
-| Servo Motor | Opens and closes the parking barrier | Added; needs verification |
-| LCD1602 | Displays a message and sensor readings | Connected; combined display needs verification |
+| Servo Motor | Opens and closes the parking barrier | Dashboard control tested |
+| LCD1602 | Displays a message and sensor readings | Message and sensor readings displayed |
 | Breadboard, Resistors and Jumper Wires | Connect components together | In use |
-| Node-RED Dashboard | Displays readings and controls the house | In progress |
+| Node-RED Dashboard | Displays readings and controls the house | In use |
 
 ## Current Pin Configuration
 
@@ -70,11 +68,9 @@ The concept image shows an initial idea of the smart home. The design and placem
 | Parking servo signal | Digital pin 13 |
 | LCD1602 | Pins 4, 5, 7, 10, 11, and 12 |
 
-These are the pin assignments in the current Arduino sketch. The complete wiring diagram will be added after checking the physical setup.
+These are the pin assignments in the current Arduino sketch. The complete wiring diagram and photographs of the setup are in the Docs folder.
 
 
-
-Additional connections will be documented after testing.
 
 
 ## Current Functionality
@@ -87,7 +83,9 @@ The fan is powered by an external power supply and can be turned on and off manu
 
 The LCD1602 is programmed to display a message and show temperature and humidity readings. The user can send a message from the Node-RED dashboard.
 
-The combined LCD and sensor display still needs to be verified.
+The LCD has displayed a message together with temperature and humidity readings.
+
+
 
 ### Temperature and Humidity
 
@@ -97,7 +95,7 @@ The DHT11 sensor measures temperature and humidity. The readings are displayed o
 
 The light sensor measures the surrounding light level. In automatic mode, both LEDs turn on when the sensor reading is at or below the dark threshold. They turn off when the reading is at or above the bright threshold.
 
-The dashboard includes controls for adjusting both thresholds. The dark threshold must be lower than the bright threshold. The threshold controls still need to be tested with the connected Arduino.
+The dashboard includes controls for adjusting both thresholds. The dark threshold must be lower than the bright threshold.
 
 The light thresholds use the raw ADC reading, which ranges from 0 to 1023. The sketch starts with a dark threshold of 5 and a bright threshold of 20. These values can be adjusted through the dashboard and may need calibration based on the actual light sensor readings.
 
@@ -133,7 +131,7 @@ Node-RED uses regular expressions to check the format of the light, temperature,
 
 Commands sent from Node-RED include `AUTO`, `RED`, `FAN_ON`, `GATE_OPEN`, `LCD:message`, `DARK:number`, and `BRIGHT:number`. Each command is followed by a newline so Arduino can process it.
 
-Testing malformed messages is still pending.
+A malformed temperature and humidity message was tested and ignored.
 
 ## Node-RED Dashboard
 
@@ -152,7 +150,6 @@ The temperature chart and statistics have displayed sensor readings on the dashb
 
 The high-temperature alert was tested in Node-RED using a simulated reading of 31 °C. The light conversion was checked using a raw reading of 3, which displayed as 0.3% after rounding.
 
-The adjustable light thresholds and the alert's appearance on the dashboard still need further testing.
 
 
 ### Light Sensor Conversion
@@ -201,21 +198,20 @@ Node-RED version: 4.1.1
 
 ## Wiring and Physical Setup
 
-The Arduino and breadboard are placed on the roof of the cardboard house. The temperature and humidity sensor is positioned inside the house. A wiring diagram and photographs of the real project will be added as development progresses. 
+The Arduino and breadboard are placed on the roof of the cardboard house. The temperature and humidity sensor is positioned inside the house. The Docs folder contains the wiring diagram and photographs of the real project.
+
 
 ## Repository 
 - `arduino code/`— Arduino sketch.
 - `node-red/flows.json`— the current Node-RED flow.
 -  `README.md` — project documentation.
- 
- ## Next Steps
+-  `Docs/` — wiring diagram and photos of the physical project.
 
-1. Verify the adjustable light thresholds with the connected Arduino.
-2. Test malformed sensor messages and confirm they are ignored.
-3. Verify the parking barrier, joystick, fan, and LCD controls.
-4. Complete the wiring diagram and add at least two photos of the physical setup.
-5. Export the latest Node-RED flow and update it in the repository.
-6. Continue testing and prepare the project demonstration.
+
+## Next Steps
+
+1. Confirm that the latest Node-RED flow is in the repository.
+2. Prepare the demonstration video and live demonstration.
    
 
 ## Process and Reflection
@@ -226,7 +222,7 @@ As the project developed, I added fan control, an LCD message, and a servo-contr
 
 One challenge was troubleshooting the original push button. This taught me to check both the wiring and the program logic when something does not work as expected.
 
-The adjustable light thresholds still need further testing. I also need to complete the wiring diagram and verify the full physical setup.
+The wiring diagram and photos of the physical setup have been added to the repository.
 
 In future improvements, I would make the wiring easier to follow and test each new feature before adding the next one.
 
@@ -235,5 +231,5 @@ In future improvements, I would make the wiring easier to follow and test each n
 -  Arduino Uno 
 -   DHT sensor library by Adafruit 
 -   Node-RED and Dashboard 2.0 
--    GitHub Desktop
+-   GitHub Desktop
 - ChatGPT for learning, solving problems, and assistance with the dashboard and project write-up.
