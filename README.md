@@ -29,6 +29,7 @@ This project targets **Tier 2**.
 - [x] Tested the joystick button for the parking barrier.
 - [x] Tested automatic lighting with the connected Arduino.
 - [x] Tested that a malformed temperature and humidity message is ignored.
+- [x] Tested adjustable automatic light thresholds from the dashboard.
 
 The system includes multiple inputs, two-way communication with Node-RED, adjustable thresholds, live statistics and a dashboard with separate pages.
 
@@ -139,14 +140,17 @@ The dashboard has two pages:
 
 ### Smart Home
 
-This page includes controls for the lights, fan, parking barrier, automatic light thresholds, and LCD message.
+This page includes controls for the lights, fan, parking barrier, and LCD message.
 
 ### Sensors & Statistics
 
 This page displays temperature, humidity, and light sensor readings. It also includes a temperature history chart, a temperature alert, and live statistics.
 
-The statistics calculate the average of the latest 10 temperature readings and the minimum and maximum readings with their timestamps. A reset button clears the temperature statistics.
-The temperature chart and statistics have displayed sensor readings on the dashboard. The reset button was tested and restarted the statistics.
+This page also includes adjustable thresholds for automatic lighting and the temperature alert.
+
+The statistics calculate the average of the latest 10 temperature readings and the minimum and maximum readings with their timestamps. A reset button clears both the temperature statistics and the chart history. The reset button was tested and both started again with new readings.
+
+The temperature alert threshold can be adjusted from the dashboard. The initial threshold is 30 °C, and the alert was tested with different threshold values.
 
 The high-temperature alert was tested in Node-RED using a simulated reading of 31 °C. The light conversion was checked using a raw reading of 3, which displayed as 0.3% after rounding.
 
@@ -208,10 +212,6 @@ The Arduino and breadboard are placed on the roof of the cardboard house. The te
 -  `Docs/` — wiring diagram and photos of the physical project.
 
 
-## Next Steps
-
-1. Confirm that the latest Node-RED flow is in the repository.
-2. Prepare the demonstration video and live demonstration.
    
 
 ## Process and Reflection
@@ -220,11 +220,12 @@ I started by connecting LEDs and reading data from the light sensor and DHT11. I
 
 As the project developed, I added fan control, an LCD message, and a servo-controlled parking barrier. I also used the joystick button to control the barrier and created a second dashboard page for sensor readings and statistics.
 
-One challenge was troubleshooting the original push button. This taught me to check both the wiring and the program logic when something does not work as expected.
-
-The wiring diagram and photos of the physical setup have been added to the repository.
+One challenge was that the small push button did not work as expected, and I could not identify the reason. To solve this, I used the joystick button to control the parking barrier instead. I tested it and confirmed that it worked. 
 
 In future improvements, I would make the wiring easier to follow and test each new feature before adding the next one.
+
+The wiring diagram and photos of the physical setup have been added to the repository(Docs) .
+
 
 ## Tools and Technologies 
 - Arduino IDE
