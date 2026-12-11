@@ -8,17 +8,426 @@
         "env": []
     },
     {
+        "id": "823226b441f6bc6e",
+        "type": "serial-port",
+        "name": "Arduino COM5",
+        "serialport": "COM5",
+        "serialbaud": "9600",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "\\n",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "9efbae0cf4df26df",
+        "type": "ui_tab",
+        "name": "Egypt",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "27bb3664d1579350",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "2f2d0439125c6e5a",
+        "type": "ui_group",
+        "name": "Live Data",
+        "tab": "9efbae0cf4df26df",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "4d0d969c2b1fc7de",
+        "type": "ui_group",
+        "name": "Egypt ",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "10422929c1372283",
+        "type": "ui-base",
+        "name": "Smart Home Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "3c17188e0ef5ace9",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "c58ad79d93a433fa",
+        "type": "ui_group",
+        "name": "EGYPT",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "8c3a2816f8eda2ab",
+        "type": "ui_group",
+        "name": "Egyptt",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "9440118fe4f5a208",
+        "type": "ui-theme",
+        "name": "Smart Home Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094ce",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "e32283ba0409d556",
+        "type": "ui-page",
+        "name": "Smart Home",
+        "ui": "10422929c1372283",
+        "path": "/smart- home",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "9440118fe4f5a208",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "318168ae2bab9463",
+        "type": "ui-group",
+        "name": "💡 Lighting Control 💡",
+        "page": "e32283ba0409d556",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "26d5c62bfb335bc8",
+        "type": "ui-group",
+        "name": "🌀 Fan Control",
+        "page": "e32283ba0409d556",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "2f8fd45170342443",
+        "type": "ui-group",
+        "name": "📝 LCD Message",
+        "page": "e32283ba0409d556",
+        "width": 6,
+        "height": 1,
+        "order": 6,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "f4ef7f291e0207a1",
+        "type": "ui-group",
+        "name": "🚗 Parking Control",
+        "page": "e32283ba0409d556",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "31f1e5ddd3cc8e48",
+        "type": "ui-page",
+        "name": "Sensors & Statistics",
+        "ui": "10422929c1372283",
+        "path": "/sensors",
+        "icon": "chart-line",
+        "layout": "grid",
+        "theme": "9440118fe4f5a208",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "e6620314a5d381fa",
+        "type": "ui-group",
+        "name": "Welcome.",
+        "page": "e32283ba0409d556",
+        "width": "13",
+        "height": 1,
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "60478011b241c4ce",
+        "type": "ui-group",
+        "name": "💡 Automatic Light Settings",
+        "page": "e32283ba0409d556",
+        "width": "6",
+        "height": 1,
+        "order": 5,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "ae0951e4e0b1772d",
+        "type": "ui-group",
+        "name": "📊 Temperature Statistics",
+        "page": "31f1e5ddd3cc8e48",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "e91cf0d72782af23",
+        "type": "ui-group",
+        "name": "🌡️ Live Sensors",
+        "page": "31f1e5ddd3cc8e48",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
         "id": "0cade3fbd2b05e9c",
         "type": "serial in",
         "z": "d888f13490a7dd53",
         "name": "",
         "serial": "823226b441f6bc6e",
-        "x": 180,
-        "y": 160,
+        "x": 700,
+        "y": 260,
         "wires": [
             [
                 "3146521157c82ce3",
-                "483eb9a5701b4cdf"
+                "483eb9a5701b4cdf",
+                "1a792d70caf7ad20"
             ]
         ]
     },
@@ -34,8 +443,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 560,
-        "y": 240,
+        "x": 1040,
+        "y": 500,
         "wires": []
     },
     {
@@ -43,15 +452,15 @@
         "type": "function",
         "z": "d888f13490a7dd53",
         "name": "red light ",
-        "func": "let match = /^Light:\\s*(\\d+)\\s*\\|\\s*Mode:\\s*(AUTO|MANUAL)\\s*$/.exec(String(msg.payload).trim());\n\nif (!match) {\n    return null;\n}\n\nmsg.payload = Number(match[1]);\nmsg.mode = match[2];\n\nreturn msg;",
+        "func": "let text = String(msg.payload).trim();\n\nlet match = /^Light:\\s*(\\d+)\\s*\\|\\s*Mode:\\s*(AUTO|MANUAL)\\s*$/.exec(text);\n\nif (!match) {\n    return null;\n}\n\nlet lightValue = Number(match[1]);\n\nif (lightValue < 0 || lightValue > 1023) {\n    return null;\n}\n\nmsg.payload = lightValue;\nmsg.mode = match[2];\n\nreturn msg;",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 380,
-        "y": 200,
+        "x": 860,
+        "y": 340,
         "wires": [
             [
                 "357ede8b110463bd",
@@ -66,7 +475,7 @@
         "z": "d888f13490a7dd53",
         "name": "light level",
         "group": "e91cf0d72782af23",
-        "order": 4,
+        "order": 5,
         "value": "payload",
         "valueType": "msg",
         "width": 3,
@@ -96,8 +505,8 @@
         "styleRounded": true,
         "styleGlow": false,
         "className": "",
-        "x": 240,
-        "y": 380,
+        "x": 1020,
+        "y": 560,
         "wires": [
             []
         ]
@@ -134,7 +543,7 @@
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
         "x": 90,
-        "y": 460,
+        "y": 500,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -147,8 +556,8 @@
         "z": "d888f13490a7dd53",
         "name": "Send to Arduino",
         "serial": "823226b441f6bc6e",
-        "x": 300,
-        "y": 480,
+        "x": 520,
+        "y": 460,
         "wires": []
     },
     {
@@ -182,10 +591,12 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 540,
-        "y": 540,
+        "x": 280,
+        "y": 440,
         "wires": [
-            []
+            [
+                "00bc5bbb570a504c"
+            ]
         ]
     },
     {
@@ -220,7 +631,7 @@
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
         "x": 100,
-        "y": 560,
+        "y": 580,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -259,7 +670,7 @@
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
         "x": 80,
-        "y": 520,
+        "y": 540,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -356,8 +767,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 430,
-        "y": 120,
+        "x": 930,
+        "y": 200,
         "wires": [
             [
                 "bc5913b08e0afd1c",
@@ -385,8 +796,8 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 710,
-        "y": 80,
+        "x": 1230,
+        "y": 260,
         "wires": []
     },
     {
@@ -402,8 +813,8 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 560,
-        "y": 200,
+        "x": 1240,
+        "y": 220,
         "wires": []
     },
     {
@@ -442,8 +853,8 @@
         "styleRounded": true,
         "styleGlow": false,
         "className": "",
-        "x": 750,
-        "y": 140,
+        "x": 1250,
+        "y": 360,
         "wires": [
             []
         ]
@@ -484,8 +895,8 @@
         "styleRounded": true,
         "styleGlow": false,
         "className": "",
-        "x": 720,
-        "y": 180,
+        "x": 1240,
+        "y": 400,
         "wires": [
             []
         ]
@@ -494,10 +905,10 @@
         "id": "42d0fc9f42defce4",
         "type": "ui-number-input",
         "z": "d888f13490a7dd53",
-        "group": "60478011b241c4ce",
+        "group": "e91cf0d72782af23",
         "name": "Dark threshold",
         "label": "Lights ON at or below",
-        "order": 1,
+        "order": 7,
         "width": "3",
         "height": "2",
         "topic": "topic",
@@ -517,8 +928,8 @@
         "iconPosition": "left",
         "iconInnerPosition": "inside",
         "spinner": "default",
-        "x": 500,
-        "y": 340,
+        "x": 80,
+        "y": 320,
         "wires": [
             [
                 "d576e9b95731a9f0"
@@ -529,10 +940,10 @@
         "id": "92340952e47cc80b",
         "type": "ui-number-input",
         "z": "d888f13490a7dd53",
-        "group": "60478011b241c4ce",
+        "group": "e91cf0d72782af23",
         "name": "Bright threshold",
         "label": "Lights OFF at or above",
-        "order": 2,
+        "order": 8,
         "width": "3",
         "height": "2",
         "topic": "topic",
@@ -552,8 +963,8 @@
         "iconPosition": "left",
         "iconInnerPosition": "inside",
         "spinner": "default",
-        "x": 740,
-        "y": 340,
+        "x": 80,
+        "y": 460,
         "wires": [
             [
                 "a2c2bbad0f4f4f07"
@@ -572,8 +983,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 510,
-        "y": 420,
+        "x": 290,
+        "y": 360,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -592,8 +1003,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 790,
-        "y": 440,
+        "x": 290,
+        "y": 400,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -631,8 +1042,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 400,
-        "y": 660,
+        "x": 420,
+        "y": 760,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -670,8 +1081,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 400,
-        "y": 700,
+        "x": 420,
+        "y": 720,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -723,8 +1134,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 200,
-        "y": 860,
+        "x": 360,
+        "y": 680,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -763,7 +1174,7 @@
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
         "x": 440,
-        "y": 780,
+        "y": 800,
         "wires": [
             [
                 "00bc5bbb570a504c"
@@ -865,8 +1276,8 @@
         "height": "5",
         "className": "",
         "interpolation": "linear",
-        "x": 190,
-        "y": 280,
+        "x": 1250,
+        "y": 300,
         "wires": [
             []
         ]
@@ -883,8 +1294,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 420,
-        "y": 60,
+        "x": 920,
+        "y": 140,
         "wires": [
             [
                 "eac9048233fa2ed4"
@@ -911,8 +1322,8 @@
         "className": "",
         "value": "payload",
         "valueType": "msg",
-        "x": 620,
-        "y": 20,
+        "x": 1020,
+        "y": 40,
         "wires": []
     },
     {
@@ -920,8 +1331,8 @@
         "type": "ui-button",
         "z": "d888f13490a7dd53",
         "group": "ae0951e4e0b1772d",
-        "name": "Reset Statistics",
-        "label": "Reset Temperature Statistics",
+        "name": "Reset Temperature Statistics and Chart",
+        "label": "Reset Statistics ",
         "order": 3,
         "width": 0,
         "height": 0,
@@ -946,11 +1357,12 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 180,
-        "y": 80,
+        "x": 840,
+        "y": 100,
         "wires": [
             [
-                "1fbcd06d917c6e0e"
+                "1fbcd06d917c6e0e",
+                "48eae7d1ee44f5c8"
             ]
         ]
     },
@@ -959,18 +1371,22 @@
         "type": "function",
         "z": "d888f13490a7dd53",
         "name": "Temperature Alert",
-        "func": "let temperature = Number(msg.payload);\n\n\nif (msg.payload == null || msg.payload === \"\" ||\n    !Number.isFinite(temperature)) {\n    return null;\n}\n\n\nif (temperature >= 30) {\n    msg.payload = \"🚨 High temperature: \" + temperature + \" °C\";\n} else {\n    msg.payload = \"✅ Temperature is below 30 °C: \" + temperature + \" °C\";\n}\n\nreturn msg;",
-        "outputs": 1,
+        "func": "let threshold = context.get(\"threshold\");\n\n// Initial value until the user chooses another one\nif (threshold === undefined) {\n    threshold = 30;\n}\n\nlet updateBox = !context.get(\"uiSynced\");\n\nif (msg.topic === \"temp_threshold\") {\n    let newThreshold = Number(msg.payload);\n\n    if (msg.payload === \"\" || msg.payload == null ||\n        !Number.isFinite(newThreshold) ||\n        newThreshold < 0 || newThreshold > 50) {\n        return null;\n    }\n\n    threshold = newThreshold;\n    context.set(\"threshold\", threshold);\n    updateBox = true;\n\n    let lastTemperature = context.get(\"lastTemperature\");\n\n    if (lastTemperature === undefined) {\n        context.set(\"uiSynced\", true);\n        return [null, { payload: threshold }];\n    }\n\n    msg.payload = lastTemperature;\n} else {\n    let temperature = Number(msg.payload);\n\n    if (msg.payload === \"\" || msg.payload == null ||\n        !Number.isFinite(temperature)) {\n        return null;\n    }\n\n    context.set(\"lastTemperature\", temperature);\n}\n\nlet temperature = Number(msg.payload);\n\nif (temperature >= threshold) {\n    msg.payload = \"🚨 High temperature: \" + temperature +\n        \" °C (limit: \" + threshold + \" °C)\";\n} else {\n    msg.payload = \"✅ Temperature is below \" + threshold +\n        \" °C: \" + temperature + \" °C\";\n}\n\nlet boxMessage = null;\n\nif (updateBox) {\n    boxMessage = { payload: threshold };\n    context.set(\"uiSynced\", true);\n}\n\nreturn [msg, boxMessage];",
+        "outputs": 2,
         "timeout": 0,
         "noerr": 0,
-        "initialize": "",
+        "initialize": "// Code added here will be run once\n// whenever the node is started.\ncontext.set(\"uiSynced\", false);\n",
         "finalize": "",
         "libs": [],
-        "x": 230,
-        "y": 20,
+        "x": 1430,
+        "y": 160,
         "wires": [
             [
-                "17330c7768737d9a"
+                "17330c7768737d9a",
+                "789e8bb4c80cb069"
+            ],
+            [
+                "7eeb7629740a0196"
             ]
         ]
     },
@@ -994,8 +1410,8 @@
         "className": "",
         "value": "payload",
         "valueType": "msg",
-        "x": 110,
-        "y": 120,
+        "x": 1290,
+        "y": 60,
         "wires": []
     },
     {
@@ -1010,8 +1426,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 750,
-        "y": 700,
+        "x": 1070,
+        "y": 440,
         "wires": [
             [
                 "f821eaf741a8b206"
@@ -1024,7 +1440,7 @@
         "z": "d888f13490a7dd53",
         "name": "Light Percentage",
         "group": "e91cf0d72782af23",
-        "order": 5,
+        "order": 6,
         "value": "payload",
         "valueType": "msg",
         "width": 3,
@@ -1054,8 +1470,8 @@
         "styleRounded": true,
         "styleGlow": false,
         "className": "",
-        "x": 770,
-        "y": 640,
+        "x": 1270,
+        "y": 480,
         "wires": [
             []
         ]
@@ -1078,261 +1494,135 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 180,
-        "y": 960,
+        "x": 140,
+        "y": 40,
         "wires": [
             []
         ]
     },
     {
-        "id": "823226b441f6bc6e",
-        "type": "serial-port",
-        "name": "Arduino COM5",
-        "serialport": "COM5",
-        "serialbaud": "9600",
-        "databits": 8,
-        "parity": "none",
-        "stopbits": 1,
-        "waitfor": "",
-        "dtr": "none",
-        "rts": "none",
-        "cts": "none",
-        "dsr": "none",
-        "newline": "\\n",
-        "bin": "false",
-        "out": "char",
-        "addchar": "\\n",
-        "responsetimeout": 10000
+        "id": "1a792d70caf7ad20",
+        "type": "debug",
+        "z": "d888f13490a7dd53",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 920,
+        "y": 260,
+        "wires": []
     },
     {
-        "id": "e91cf0d72782af23",
-        "type": "ui-group",
-        "name": "🌡️ Live Sensors",
-        "page": "31f1e5ddd3cc8e48",
-        "width": 6,
-        "height": 1,
-        "order": 2,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
+        "id": "c9311767d94aa706",
+        "type": "inject",
+        "z": "d888f13490a7dd53",
+        "name": "Test High Temperature",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "31",
+        "payloadType": "num",
+        "x": 1200,
+        "y": 140,
+        "wires": [
+            [
+                "436a95b9571d5663"
+            ]
+        ]
     },
     {
-        "id": "318168ae2bab9463",
-        "type": "ui-group",
-        "name": "💡 Lighting Control 💡",
-        "page": "e32283ba0409d556",
-        "width": 6,
-        "height": 1,
+        "id": "789e8bb4c80cb069",
+        "type": "debug",
+        "z": "d888f13490a7dd53",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1280,
+        "y": 20,
+        "wires": []
+    },
+    {
+        "id": "7eeb7629740a0196",
+        "type": "ui-number-input",
+        "z": "d888f13490a7dd53",
+        "group": "e91cf0d72782af23",
+        "name": "Temperature threshold",
+        "label": "Temperature alert threshold (°C)",
         "order": 4,
-        "showTitle": true,
+        "width": 0,
+        "height": 0,
+        "topic": "temp_threshold",
+        "topicType": "str",
+        "min": 0,
+        "max": "50",
+        "step": 1,
+        "tooltip": "",
+        "delay": 300,
+        "passthru": false,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
         "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
+        "clearable": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "spinner": "default",
+        "x": 1460,
+        "y": 240,
+        "wires": [
+            [
+                "436a95b9571d5663"
+            ]
+        ]
     },
     {
-        "id": "60478011b241c4ce",
-        "type": "ui-group",
-        "name": "💡 Automatic Light Settings",
-        "page": "e32283ba0409d556",
-        "width": "6",
-        "height": 1,
-        "order": 5,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
+        "id": "48eae7d1ee44f5c8",
+        "type": "function",
+        "z": "d888f13490a7dd53",
+        "name": "Clear Temperature Chart",
+        "func": "msg.payload = [];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 670,
+        "y": 40,
+        "wires": [
+            [
+                "7ac7dcea08ac784a"
+            ]
+        ]
     },
     {
-        "id": "26d5c62bfb335bc8",
-        "type": "ui-group",
-        "name": "🌀 Fan Control",
-        "page": "e32283ba0409d556",
-        "width": 6,
-        "height": 1,
-        "order": 2,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
-        "id": "2f8fd45170342443",
-        "type": "ui-group",
-        "name": "📝 LCD Message",
-        "page": "e32283ba0409d556",
-        "width": 6,
-        "height": 1,
-        "order": 6,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
-        "id": "f4ef7f291e0207a1",
-        "type": "ui-group",
-        "name": "🚗 Parking Control",
-        "page": "e32283ba0409d556",
-        "width": 6,
-        "height": 1,
-        "order": 3,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
-        "id": "ae0951e4e0b1772d",
-        "type": "ui-group",
-        "name": "📊 Temperature Statistics",
-        "page": "31f1e5ddd3cc8e48",
-        "width": 6,
-        "height": 1,
-        "order": 1,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
-        "id": "e6620314a5d381fa",
-        "type": "ui-group",
-        "name": "Welcome.",
-        "page": "e32283ba0409d556",
-        "width": "13",
-        "height": 1,
-        "order": 1,
-        "showTitle": false,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default"
-    },
-    {
-        "id": "31f1e5ddd3cc8e48",
-        "type": "ui-page",
-        "name": "Sensors & Statistics",
-        "ui": "10422929c1372283",
-        "path": "/sensors",
-        "icon": "chart-line",
-        "layout": "grid",
-        "theme": "9440118fe4f5a208",
-        "breakpoints": [
-            {
-                "name": "Default",
-                "px": "0",
-                "cols": "3"
-            },
-            {
-                "name": "Tablet",
-                "px": "576",
-                "cols": "6"
-            },
-            {
-                "name": "Small Desktop",
-                "px": "768",
-                "cols": "9"
-            },
-            {
-                "name": "Desktop",
-                "px": "1024",
-                "cols": "12"
-            }
-        ],
-        "order": 1,
-        "className": "",
-        "visible": "true",
-        "disabled": "false"
-    },
-    {
-        "id": "e32283ba0409d556",
-        "type": "ui-page",
-        "name": "Smart Home",
-        "ui": "10422929c1372283",
-        "path": "/smart- home",
-        "icon": "home",
-        "layout": "grid",
-        "theme": "9440118fe4f5a208",
-        "breakpoints": [
-            {
-                "name": "Default",
-                "px": "0",
-                "cols": "3"
-            },
-            {
-                "name": "Tablet",
-                "px": "576",
-                "cols": "6"
-            },
-            {
-                "name": "Small Desktop",
-                "px": "768",
-                "cols": "9"
-            },
-            {
-                "name": "Desktop",
-                "px": "1024",
-                "cols": "12"
-            }
-        ],
-        "order": 2,
-        "className": "",
-        "visible": true,
-        "disabled": false
-    },
-    {
-        "id": "10422929c1372283",
-        "type": "ui-base",
-        "name": "Smart Home Dashboard",
-        "path": "/dashboard",
-        "appIcon": "",
-        "includeClientData": true,
-        "acceptsClientConfig": [
-            "ui-notification",
-            "ui-control"
-        ],
-        "showPathInSidebar": false,
-        "headerContent": "page",
-        "navigationStyle": "default",
-        "titleBarStyle": "default",
-        "showReconnectNotification": true,
-        "notificationDisplayTime": 1,
-        "showDisconnectNotification": true,
-        "allowInstall": false
-    },
-    {
-        "id": "9440118fe4f5a208",
-        "type": "ui-theme",
-        "name": "Smart Home Theme",
-        "colors": {
-            "surface": "#ffffff",
-            "primary": "#0094ce",
-            "bgPage": "#eeeeee",
-            "groupBg": "#ffffff",
-            "groupOutline": "#cccccc"
-        },
-        "sizes": {
-            "density": "default",
-            "pagePadding": "12px",
-            "groupGap": "12px",
-            "groupBorderRadius": "4px",
-            "widgetGap": "12px"
-        }
-    },
-    {
-        "id": "256128fea909dd76",
+        "id": "f8c07a7a3f2f91f9",
         "type": "global-config",
         "env": [],
         "modules": {
             "node-red-node-serialport": "2.0.3",
+            "node-red-dashboard": "3.6.6",
             "@flowfuse/node-red-dashboard": "1.30.2"
         }
     }
